@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#ffffff",
+                    "secondary-fixed": "#e2e2e2",
+                    "tertiary-fixed": "#d2e5f5",
+                    "primary-fixed": "#c3f400",
+                    "surface-dim": "#131313",
+                    "surface-container-low": "#1c1b1b",
+                    "on-secondary-container": "#b4b5b5",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "inverse-primary": "#506600",
+                    "surface-tint": "#abd600",
+                    "tertiary": "#ffffff",
+                    "background": "#131313",
+                    "surface": "#131313",
+                    "on-primary-container": "#556d00",
+                    "surface-container": "#201f1f",
+                    "on-primary-fixed-variant": "#3c4d00",
+                    "on-secondary-fixed-variant": "#454747",
+                    "on-error-container": "#ffdad6",
+                    "on-error": "#690005",
+                    "surface-container-high": "#2a2a2a",
+                    "error": "#ffb4ab",
+                    "on-background": "#e5e2e1",
+                    "on-tertiary-fixed-variant": "#374956",
+                    "tertiary-container": "#d2e5f5",
+                    "surface-container-highest": "#353534",
+                    "outline-variant": "#444933",
+                    "primary-container": "#c3f400",
+                    "tertiary-fixed-dim": "#b6c9d8",
+                    "secondary": "#c6c6c7",
+                    "inverse-on-surface": "#313030",
+                    "on-tertiary": "#21323e",
+                    "surface-variant": "#353534",
+                    "surface-bright": "#3a3939",
+                    "error-container": "#93000a",
+                    "on-tertiary-fixed": "#0b1d29",
+                    "on-tertiary-container": "#556774",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "on-secondary": "#2f3131",
+                    "on-primary-fixed": "#161e00",
+                    "outline": "#8e9379",
+                    "on-surface-variant": "#c4c9ac",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-fixed-dim": "#abd600",
+                    "on-surface": "#e5e2e1",
+                    "on-primary": "#283500",
+                    "secondary-container": "#454747",
+                    "inverse-surface": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "unit": "4px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Oswald"],
+                    "body-md": ["Inter"],
+                    "headline-sm": ["Oswald"],
+                    "headline-md": ["Oswald"],
+                    "headline-lg-mobile": ["Oswald"],
+                    "label-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Oswald"]
+            },
+            "fontSize": {
+                    "display-lg": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["36px", {"lineHeight": "1.1", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.1", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .hard-shadow {
+            box-shadow: 4px 4px 0px #c3f400;
+        }
+        .hard-shadow:active {
+            box-shadow: 0px 0px 0px #c3f400;
+            transform: translate(4px, 4px);
+        }
+        .bg-obsidian { background-color: #0e0e0e; }
+        .border-iron { border-color: #353534; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+    <!-- TopNavBar -->
+    <nav class="w-full top-0 sticky z-50 bg-background border-b-2 border-primary-fixed">
+        <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+            <div class="font-display-lg text-headline-sm md:text-headline-md text-primary-fixed italic tracking-tighter">FORGE ATHLETICS</div>
+            <div class="hidden md:flex gap-8">
+                <a class="font-label-md text-label-md uppercase tracking-widest text-primary-fixed border-b-2 border-primary-fixed pb-1" href="#">PROGRAMS</a>
+                <a class="font-label-md text-label-md uppercase tracking-widest text-primary hover:text-primary-fixed transition-colors" href="#">MEMBERSHIP</a>
+                <a class="font-label-md text-label-md uppercase tracking-widest text-primary hover:text-primary-fixed transition-colors" href="#">TRAINERS</a>
+                <a class="font-label-md text-label-md uppercase tracking-widest text-primary hover:text-primary-fixed transition-colors" href="#">RECOVERY</a>
+            </div>
+            <button class="bg-primary-fixed text-on-primary-fixed font-label-md px-6 py-2 uppercase tracking-widest hover:bg-surface-container-highest transition-all duration-200 active:scale-95">JOIN NOW</button>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="relative min-h-[921px] flex items-center justify-start overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img class="w-full h-full object-cover opacity-40" data-alt="A gritty, high-contrast action shot of a professional athlete lifting heavy weights in a dark, obsidian-clad industrial gym environment. Harsh Electric Lime overhead lighting casts dramatic shadows on metallic surfaces. The atmosphere is intense, focused, and premium, dominated by deep blacks and bright neon accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBHQgolmVlh8g7E5-f4rsWCG1dE2z3kyqSpsRsWFqrh8kbyx3KhrlSd40V-bQSYTgyNu9qI5OlLDB61fl85EVkSSTKGw8_lSt7n_dOiSfUJkxfAC7Q-1-gIt_baezX0PpzOQd14PLj3TqNUzp3BG53tg9KCUDrF4ueSv5qHc4ISjbzfXqhKykK0fPzpds6G5vFQuM2GsD-vFxHA5-UOLj_w0kyjIi98WJaI-Cglkv_-nHy6XSRmXf0fOshCxn4rE4m9RAXbCr4dJGb"/>
+            <div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+        </div>
+        <div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+            <div class="max-w-4xl space-y-8">
+                <h1 class="font-display-lg text-[60px] md:text-display-lg uppercase leading-none">
+                    NO WEAKNESS.<br/>
+                    <span class="text-primary-fixed">ONLY PROGRESS.</span>
+                </h1>
+                <p class="font-body-lg text-body-lg text-secondary max-w-xl">
+                    Forged in the dark. Built for the elite. Experience the most advanced training facility designed for those who refuse to settle.
+                </p>
+                <div class="flex flex-col md:flex-row gap-6 pt-4">
+                    <button class="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-10 py-5 uppercase tracking-widest hard-shadow transition-all font-bold">
+                        JOIN THE FORGE
+                    </button>
+                    <button class="border-2 border-primary text-primary font-label-md text-label-md px-10 py-5 uppercase tracking-widest hover:bg-primary hover:text-background transition-all font-bold">
+                        VIEW PROGRAMS
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Stats Bar -->
+    <section class="bg-primary-fixed text-on-primary-fixed py-8 border-y-2 border-primary-fixed">
+        <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+                <div class="flex flex-col md:flex-row items-center gap-4">
+                    <span class="font-display-lg text-headline-lg">24/7</span>
+                    <span class="font-label-md text-label-md uppercase tracking-tighter font-black">ACCESS TO POWER</span>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-4">
+                    <span class="font-display-lg text-headline-lg">50+</span>
+                    <span class="font-label-md text-label-md uppercase tracking-tighter font-black">ELITE CLASSES</span>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-4">
+                    <span class="font-display-lg text-headline-lg">12</span>
+                    <span class="font-label-md text-label-md uppercase tracking-tighter font-black">PRO COACHES</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Programs Section -->
+    <section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+        <div class="mb-16">
+            <h2 class="font-display-lg text-headline-lg-mobile md:text-headline-lg uppercase mb-4">ENGINEERED PROGRAMS</h2>
+            <div class="h-1 w-24 bg-primary-fixed"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Strength Card -->
+            <div class="group relative bg-surface-container-low border border-iron p-8 hover:border-primary-fixed transition-all duration-300">
+                <span class="material-symbols-outlined text-primary-fixed text-5xl mb-6" data-icon="fitness_center">fitness_center</span>
+                <h3 class="font-display-lg text-headline-sm uppercase mb-4">STRENGTH TRAINING</h3>
+                <p class="text-secondary font-body-md mb-8">Heavy-duty powerlifting and bodybuilding circuits designed for maximum hypertrophy and force output.</p>
+                <div class="flex items-center gap-2 text-primary-fixed font-label-md text-label-md group-hover:gap-4 transition-all">
+                    EXPLORE <span class="material-symbols-outlined">arrow_forward</span>
+                </div>
+            </div>
+            <!-- HIIT Card -->
+            <div class="group relative bg-surface-container-low border border-iron p-8 hover:border-primary-fixed transition-all duration-300">
+                <span class="material-symbols-outlined text-primary-fixed text-5xl mb-6" data-icon="bolt">bolt</span>
+                <h3 class="font-display-lg text-headline-sm uppercase mb-4">HIGH-OCTANE HIIT</h3>
+                <p class="text-secondary font-body-md mb-8">Aggressive interval training that pushes metabolic thresholds. Designed for explosive speed and endurance.</p>
+                <div class="flex items-center gap-2 text-primary-fixed font-label-md text-label-md group-hover:gap-4 transition-all">
+                    EXPLORE <span class="material-symbols-outlined">arrow_forward</span>
+                </div>
+            </div>
+            <!-- Recovery Card -->
+            <div class="group relative bg-surface-container-low border border-iron p-8 hover:border-primary-fixed transition-all duration-300">
+                <span class="material-symbols-outlined text-primary-fixed text-5xl mb-6" data-icon="self_improvement">self_improvement</span>
+                <h3 class="font-display-lg text-headline-sm uppercase mb-4">ELITE RECOVERY</h3>
+                <p class="text-secondary font-body-md mb-8">Cryotherapy, infrared saunas, and mobility workshops to ensure your body repairs faster than you break it.</p>
+                <div class="flex items-center gap-2 text-primary-fixed font-label-md text-label-md group-hover:gap-4 transition-all">
+                    EXPLORE <span class="material-symbols-outlined">arrow_forward</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Membership Section -->
+    <section class="bg-surface-container-lowest py-24 border-t-2 border-iron">
+        <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-display-lg text-headline-lg-mobile md:text-headline-lg uppercase mb-4">CHOOSE YOUR RANK</h2>
+                <p class="text-secondary uppercase tracking-[0.2em]">Tiered Performance Access</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+                <!-- Athlete -->
+                <div class="bg-background border-2 border-iron p-10 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-display-lg text-headline-md uppercase mb-2">ATHLETE</h3>
+                        <div class="text-4xl font-display-lg text-primary-fixed mb-8">$50<span class="text-body-md text-secondary">/MO</span></div>
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-center gap-3 text-secondary">
+                                <span class="material-symbols-outlined text-primary-fixed" data-icon="check_circle">check_circle</span> 24/7 Gym Access
+                            </li>
+                            <li class="flex items-center gap-3 text-secondary">
+                                <span class="material-symbols-outlined text-primary-fixed" data-icon="check_circle">check_circle</span> Standard Locker Rooms
+                            </li>
+                            <li class="flex items-center gap-3 text-secondary">
+                                <span class="material-symbols-outlined text-primary-fixed" data-icon="check_circle">check_circle</span> 2 Guest Passes / Mo
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="w-full border-2 border-white py-4 font-label-md uppercase tracking-widest hover:bg-white hover:text-black transition-all">SELECT PLAN</button>
+                </div>
+                <!-- Elite -->
+                <div class="bg-background border-2 border-primary-fixed p-10 flex flex-col justify-between relative transform md:-translate-y-4 shadow-2xl">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary-fixed text-black font-label-md px-4 py-1 text-xs font-bold uppercase tracking-widest">MOST POPULAR</div>
+                    <div>
+                        <h3 class="font-display-lg text-headline-md uppercase mb-2">ELITE</h3>
+                        <div class="text-4xl font-display-lg text-primary-fixed mb-8">$95<span class="text-body-md text-secondary">/MO</span></div>
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-center gap-3 text-primary">
+                                <span class="material-symbols-outlined text-primary-fixed" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span> ALL Athlete Perks
+                            </li>
+                            <li class="flex items-center gap-3 text-primary">
+                                <span class="material-symbols-outlined text-primary-fixed" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span> Unlimited HIIT Classes
+                            </li>
+                            <li class="flex items-center gap-3 text-primary">
+                                <span class="material-symbols-outlined text-primary-fixed" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span> Recovery Zone Access
+                            </li>
+                            <li class="flex items-center gap-3 text-primary">
+                                <span class="material-symbols-outlined text-primary-fixed" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span> 1 Monthly PT Session
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="w-full bg-primary-fixed text-black py-4 font-label-md uppercase tracking-widest font-bold hard-shadow transition-all">GO ELITE</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Trainers Section -->
+    <section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+        <div class="flex justify-between items-end mb-16">
+            <div>
+                <h2 class="font-display-lg text-headline-lg-mobile md:text-headline-lg uppercase mb-4">THE ARCHITECTS</h2>
+                <p class="text-secondary uppercase tracking-[0.2em]">World-Class Specialists</p>
+            </div>
+            <div class="flex gap-4">
+                <button class="w-12 h-12 border border-iron flex items-center justify-center hover:bg-primary-fixed hover:text-black transition-all">
+                    <span class="material-symbols-outlined">chevron_left</span>
+                </button>
+                <button class="w-12 h-12 border border-iron flex items-center justify-center hover:bg-primary-fixed hover:text-black transition-all">
+                    <span class="material-symbols-outlined">chevron_right</span>
+                </button>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <!-- Trainer 1 -->
+            <div class="group bg-surface-container border border-iron">
+                <div class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+                    <img class="w-full h-full object-cover" data-alt="A portrait of a male elite trainer with a fierce expression, standing in a dimly lit industrial gym with iron chains in the background. High-contrast lighting highlights muscle definition and a gritty, professional aesthetic. The color palette is strictly deep charcoal and white with subtle lime reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlTG9H6vWexYbXL_xG3NtsyU4qOv3VwV0QNMeTjOc6q14BpXOXeI7QHLFmVV8UEouFWTVZBSgZ-5IKGUbqSQ2t15TInDFB-x10Yfxr75XvEQzMZKN5VmwjqIquC0K5QEPlV1vapAdXZGdXOPbQUHcKWNIL4kF-1D6-QVTQQhNdcGq1ETX_oUkXdmNovhCLrt-odNAQMZD6TM4qrv96leSpsD0l9mg1Kf9tuV6p5GKxaNkJ99PeJkA8MkyW9v0-qmCeNO5w08pbcsTc"/>
+                </div>
+                <div class="p-6">
+                    <h4 class="font-display-lg text-headline-sm uppercase">MARCUS VANCE</h4>
+                    <p class="text-primary-fixed font-label-md text-xs uppercase tracking-widest">Strength Lead</p>
+                </div>
+            </div>
+            <!-- Trainer 2 -->
+            <div class="group bg-surface-container border border-iron">
+                <div class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+                    <img class="w-full h-full object-cover" data-alt="A portrait of a female trainer in mid-movement, performing a dynamic kettlebell swing in a dark gym environment. Her expression is focused and powerful. Dramatic, cold rim lighting silhouettes her against a dark stone wall, maintaining a premium industrial sport branding look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYqFj-2nm8bS5xyiyocQ2yKZO132QlS_enDLzg45y5L6WzUHpGoGmjHlCMV8A-zBBmCGEiGVoy7bypXfAzH0hKdKZqO1AMxVkmS8MrikOMAMbaj7-NRV3AVr6n8E-uE8gcRpnYFBGF6mfB2oo3595ZOqI560zxrhVsa7QylULcZZ1N9F0rX4BzGylV1xqWtl4inIejigmRZW6ED0F957w_xziri881XZ1VHWwKLdn-8jmkPz5npb7ss3d5TJzrRNIUaEcfdylnHTts"/>
+                </div>
+                <div class="p-6">
+                    <h4 class="font-display-lg text-headline-sm uppercase">SARAH CHEN</h4>
+                    <p class="text-primary-fixed font-label-md text-xs uppercase tracking-widest">HIIT Specialist</p>
+                </div>
+            </div>
+            <!-- Trainer 3 -->
+            <div class="group bg-surface-container border border-iron">
+                <div class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+                    <img class="w-full h-full object-cover" data-alt="A male trainer with visible intensity, wrapping his hands for a boxing session. The background is an industrial training facility with exposed concrete and metal pipes. High-contrast black and white photography style with selective Electric Lime accents on the gym equipment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm5hmbaxK0XZ6OTHeNykw-eBwkc2zZSqbDD-ZPCfUxGjTV0UVVLj-eY5Xl_oAP4kcdBbhL_JyYDniWCLvxbnhCDOf1T5pOCT2ELq6HHWP-9S4FOrPUN5YhfCIl-MFZ6PAegkngU1Fdpt8yT0mNNpSq1mnyFQs8zZ1_EN_GpdzWiLXIp5Nc_ziAeXfeqa9ZBrAagC21DEz8yO6AGsxjeJHAmsFlIcujz953eC3AsZz39epaWCg4ZmICeZK7nYaimL8mN_fe8xmV_Eoh"/>
+                </div>
+                <div class="p-6">
+                    <h4 class="font-display-lg text-headline-sm uppercase">JAXON REED</h4>
+                    <p class="text-primary-fixed font-label-md text-xs uppercase tracking-widest">Performance Coach</p>
+                </div>
+            </div>
+            <!-- Trainer 4 -->
+            <div class="group bg-surface-container border border-iron">
+                <div class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+                    <img class="w-full h-full object-cover" data-alt="A portrait of a male trainer standing confidently in a heavy-metal weight room. The mood is industrial and elite, with low-key lighting that emphasizes texture and power. The aesthetic is clean, modern, and high-contrast, fitting for a premium athletic facility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5TuzKcf_eTVe2waZMkAzqzX0FgtJwGYS62vATRAUi0SMFYVpi0nOgJwx0VxhDs2BP3HpoubgUaJTupCOHYSC79zJSx6RQ9J3TEH8SStAzUm2OYFOJXy5Xy5GRv_qFEqyxGgSCmgupwUc0eraUnRVZsJYZoRXfo001Sk2Szg_ICmSqKE4b4qyuHds95b22g6GHK9wnXb1hxgUtFC0jlVE5Enk7wv1SHDujHfLw6AJR0azYI6yFhVHUw6-0O3SK8EU3MnmPEi7k26EK"/>
+                </div>
+                <div class="p-6">
+                    <h4 class="font-display-lg text-headline-sm uppercase">LEON KRUZE</h4>
+                    <p class="text-primary-fixed font-label-md text-xs uppercase tracking-widest">Recovery Expert</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="w-full bg-surface-container-lowest border-t-2 border-white">
+        <div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-12 gap-gutter max-w-container-max mx-auto">
+            <div class="flex flex-col gap-4 items-center md:items-start">
+                <div class="font-display-lg text-headline-sm text-primary-fixed italic">FORGE ATHLETICS</div>
+                <p class="font-body-md text-body-md text-secondary">©2024 FORGE ATHLETICS. NO WEAKNESS.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-8">
+                <a class="font-body-md text-body-md text-secondary hover:text-white transition-colors" href="#">PRIVACY POLICY</a>
+                <a class="font-body-md text-body-md text-secondary hover:text-white transition-colors" href="#">TERMS OF SERVICE</a>
+                <a class="font-body-md text-body-md text-secondary hover:text-white transition-colors" href="#">CONTACT US</a>
+                <a class="font-body-md text-body-md text-secondary hover:text-white transition-colors" href="#">LOCATIONS</a>
+            </div>
+            <div class="flex gap-4">
+                <a class="w-10 h-10 border border-iron flex items-center justify-center hover:text-primary-fixed hover:border-primary-fixed transition-all" href="#">
+                    <span class="material-symbols-outlined text-sm">public</span>
+                </a>
+                <a class="w-10 h-10 border border-iron flex items-center justify-center hover:text-primary-fixed hover:border-primary-fixed transition-all" href="#">
+                    <span class="material-symbols-outlined text-sm">share</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Interactive script for hard-shadow active state -->
+    <script>
+        document.querySelectorAll('.hard-shadow').forEach(btn => {
+            btn.addEventListener('mousedown', () => {
+                btn.style.transform = 'translate(4px, 4px)';
+                btn.style.boxShadow = '0px 0px 0px #c3f400';
+            });
+            btn.addEventListener('mouseup', () => {
+                btn.style.transform = 'translate(0, 0)';
+                btn.style.boxShadow = '4px 4px 0px #c3f400';
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = 'translate(0, 0)';
+                btn.style.boxShadow = '4px 4px 0px #c3f400';
+            });
+        });
+    </script>
+</body>
+</html>
